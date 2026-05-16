@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AURUM Fine Dining — A Michelin Three-Star culinary experience in the heart of Manhattan, New York City.">
+<meta name="keywords" content="fine dining, restaurant, Michelin star, New York, luxury dining, AURUM">
+<meta name="author" content="AURUM Fine Dining">
+<meta property="og:title" content="AURUM — Fine Dining Experience">
+<meta property="og:description" content="Where every dish tells a story. Reserve your table at Manhattan's most celebrated restaurant.">
+<meta property="og:type" content="website">
+<title>AURUM — Fine Dining Experience</title>
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Custom Styles -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               LOADER                    -->
+<!-- ═══════════════════════════════════════ -->
+<div id="loader">
+  <div style="text-align:center;">
+    <div style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);letter-spacing:6px;margin-bottom:30px;">AURUM</div>
+    <div class="loader-ring" style="margin:0 auto;"></div>
+    <div class="loader-text" style="margin-top:20px;">PREPARING YOUR EXPERIENCE</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!--           WHATSAPP FLOAT BUTTON         -->
+<!-- ═══════════════════════════════════════ -->
+<a href="https://wa.me/1234567890" class="wa-float" title="WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               NAVBAR                    -->
+<!-- ═══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-logo">AUR<span>UM</span></a>
+    <div class="nav-links" id="desktop-nav">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#chefs" class="nav-link">Chefs</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#admin" class="nav-link admin-link" onclick="toggleAdmin(event)">Admin</a>
+    </div>
+    <div class="nav-right">
+      <a href="#reservation" class="btn-reserve" id="nav-reserve">Reserve</a>
+      <button onclick="toggleMobileMenu()" class="hamburger" id="menu-btn" aria-label="Toggle menu">
+        <span id="mb1"></span>
+        <span id="mb2"></span>
+        <span id="mb3"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════ -->
+<!--            MOBILE MENU                  -->
+<!-- ═══════════════════════════════════════ -->
+<div class="mobile-menu" id="mobile-menu">
+  <button onclick="toggleMobileMenu()" class="mobile-close" aria-label="Close menu">✕</button>
+  <a href="#about" onclick="toggleMobileMenu()">About</a>
+  <a href="#menu" onclick="toggleMobileMenu()">Menu</a>
+  <a href="#chefs" onclick="toggleMobileMenu()">Chefs</a>
+  <a href="#gallery" onclick="toggleMobileMenu()">Gallery</a>
+  <a href="#reservation" onclick="toggleMobileMenu()">Reserve</a>
+  <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+  <div class="gold-line"></div>
+  <div class="mobile-phone">+1 800 AURUM</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               HERO                      -->
+<!-- ═══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Est. 2008 · New York City</div>
+    <h1 class="hero-title">
+      Where Every Dish<br>
+      <em>Tells a Story</em>
+    </h1>
+    <p class="hero-subtitle">An unparalleled culinary journey crafted from the world's finest ingredients</p>
+    <div class="hero-cta-group">
+      <a href="#reservation" class="hero-cta-primary">Reserve a Table</a>
+      <a href="#menu" class="hero-cta-sec">Explore Menu</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge">
+        <div class="hero-badge-value">★★★</div>
+        <div class="hero-badge-label">Michelin Stars</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-badge">
+        <div class="hero-badge-value">#1</div>
+        <div class="hero-badge-label">NYC Fine Dining</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-badge">
+        <div class="hero-badge-value">15+</div>
+        <div class="hero-badge-label">Years of Craft</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               ABOUT                     -->
+<!-- ═══════════════════════════════════════ -->
+<section id="about" class="section-dark">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800&q=80" alt="Restaurant interior" class="about-image">
+        <div class="about-accent"></div>
+        <div class="about-year"><strong>15</strong><span>Years</span></div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-tag">Our Story</div>
+        <div class="gold-line" style="margin:16px 0;"></div>
+        <h2 class="section-title">A Legacy of <span>Culinary Excellence</span></h2>
+        <div class="gold-line" style="margin:24px 0;"></div>
+        <p class="section-subtitle" style="margin-bottom:20px;">Founded in 2008 by Chef Étienne Moreau, AURUM was born from a singular obsession: that every plate should be a revelation. Nestled in the heart of Manhattan, our dining room is a sanctuary of refinement where classical French technique meets the bold spirit of New York.</p>
+        <p class="section-subtitle" style="margin-bottom:36px;">We source ingredients from over 40 artisanal farms and producers worldwide, ensuring that each component of every dish meets our exacting standards.</p>
+        <div class="about-stats">
+          <div><div class="stat-big">40+</div><div class="stat-small-label">Artisan Suppliers</div></div>
+          <div><div class="stat-big">120</div><div class="stat-small-label">Seat Capacity</div></div>
+          <div><div class="stat-big">800+</div><div class="stat-small-label">Wine Labels</div></div>
+        </div>
+        <a href="#reservation" class="btn-reserve">Book Your Evening</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               STATS BAR                 -->
+<!-- ═══════════════════════════════════════ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-item reveal"><div class="stat-num" data-target="15">0</div><div class="stat-label">Years of Excellence</div></div>
+      <div class="stat-item reveal"><div class="stat-num" data-target="50000">0</div><div class="stat-label">Guests Served</div></div>
+      <div class="stat-item reveal"><div class="stat-num" data-target="98">0</div><div class="stat-label">% Satisfaction Rate</div></div>
+      <div class="stat-item reveal"><div class="stat-num" data-target="3">0</div><div class="stat-label">Michelin Stars</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--           POPULAR DISHES                -->
+<!-- ═══════════════════════════════════════ -->
+<section id="dishes" class="section-dark">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;" class="reveal">
+      <div class="section-tag">Chef's Selection</div>
+      <div class="gold-line" style="margin:16px auto;"></div>
+      <h2 class="section-title">Our Signature <span>Creations</span></h2>
+      <p class="section-subtitle" style="max-width:500px;margin:20px auto 0;">Each dish is a meditation on flavour, texture, and artistry — conceived by our kitchen and perfected through thousands of iterations.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card reveal">
+        <div class="dish-badge">Chef's Pick</div>
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="A5 Wagyu Tenderloin" class="dish-img">
+        <div class="dish-info">
+          <div class="dish-name">A5 Wagyu Tenderloin</div>
+          <div class="dish-desc">Japanese A5 Wagyu, black truffle jus, micro herbs, pomme purée</div>
+          <div class="dish-footer">
+            <div class="dish-price">$185</div>
+            <button class="dish-add" onclick="addToCart(this,'A5 Wagyu Tenderloin',185)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-badge">Seasonal</div>
+        <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80" alt="Atlantic Lobster Bisque" class="dish-img">
+        <div class="dish-info">
+          <div class="dish-name">Atlantic Lobster Bisque</div>
+          <div class="dish-desc">Maine lobster, saffron emulsion, Oscietra caviar, gold leaf</div>
+          <div class="dish-footer">
+            <div class="dish-price">$95</div>
+            <button class="dish-add" onclick="addToCart(this,'Atlantic Lobster Bisque',95)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Duck Confit Royale" class="dish-img">
+        <div class="dish-info">
+          <div class="dish-name">Duck Confit Royale</div>
+          <div class="dish-desc">72-hour confit leg, cherry gastrique, foie gras torchon, hazelnut</div>
+          <div class="dish-footer">
+            <div class="dish-price">$120</div>
+            <button class="dish-add" onclick="addToCart(this,'Duck Confit Royale',120)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-badge">Award-Winning</div>
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80" alt="Chocolate Universe" class="dish-img">
+        <div class="dish-info">
+          <div class="dish-name">Chocolate Universe</div>
+          <div class="dish-desc">Valrhona sphere, passion fruit, praline, gold dust, edible flowers</div>
+          <div class="dish-footer">
+            <div class="dish-price">$45</div>
+            <button class="dish-add" onclick="addToCart(this,'Chocolate Universe',45)">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CART -->
+    <div id="cart">
+      <div class="cart-header">
+        <div class="cart-title">Your Order</div>
+        <button onclick="clearCart()" class="cart-clear">Clear</button>
+      </div>
+      <div id="cart-items"></div>
+      <div class="gold-line-full" style="margin:20px 0;"></div>
+      <div class="cart-total-row">
+        <div class="cart-total-label">Estimated Total</div>
+        <div class="cart-total" id="cart-total">$0</div>
+      </div>
+      <button onclick="placeOrder()" class="btn-reserve" style="width:100%;margin-top:20px;">Proceed to Reserve</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--           INTERACTIVE MENU              -->
+<!-- ═══════════════════════════════════════ -->
+<section id="menu" class="section-black">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:50px;" class="reveal">
+      <div class="section-tag">À La Carte</div>
+      <div class="gold-line" style="margin:16px auto;"></div>
+      <h2 class="section-title">The Full <span>Menu</span></h2>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" onclick="switchTab(this,'starters')">Starters</button>
+      <button class="menu-tab" onclick="switchTab(this,'mains')">Mains</button>
+      <button class="menu-tab" onclick="switchTab(this,'desserts')">Desserts</button>
+      <button class="menu-tab" onclick="switchTab(this,'wines')">Wines</button>
+    </div>
+    <div class="menu-content" id="menu-content" class="reveal"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               CHEFS                     -->
+<!-- ═══════════════════════════════════════ -->
+<section id="chefs" class="section-dark">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;" class="reveal">
+      <div class="section-tag">The Artisans</div>
+      <div class="gold-line" style="margin:16px auto;"></div>
+      <h2 class="section-title">Masters of <span>Their Craft</span></h2>
+    </div>
+    <div class="chefs-grid">
+      <div class="chef-card reveal">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&q=80" alt="Chef Étienne Moreau" class="chef-img">
+        <div class="chef-name">Étienne Moreau</div>
+        <div class="chef-role">Executive Chef &amp; Founder</div>
+        <div class="gold-line" style="margin:12px auto;"></div>
+        <div class="chef-bio">Trained at Le Cordon Bleu Paris, with 20 years across Michelin-starred kitchens in Lyon, Tokyo, and New York.</div>
+      </div>
+      <div class="chef-card reveal">
+        <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=400&q=80" alt="Chef Aria Chen" class="chef-img">
+        <div class="chef-name">Aria Chen</div>
+        <div class="chef-role">Pastry Chef</div>
+        <div class="gold-line" style="margin:12px auto;"></div>
+        <div class="chef-bio">A graduate of the Ferrandi School, Aria brings avant-garde techniques that transform dessert into theatre.</div>
+      </div>
+      <div class="chef-card reveal">
+        <img src="https://images.unsplash.com/photo-1622021142947-da7dedc7c39a?w=400&q=80" alt="Chef Marcus Webb" class="chef-img">
+        <div class="chef-name">Marcus Webb</div>
+        <div class="chef-role">Sous Chef</div>
+        <div class="gold-line" style="margin:12px auto;"></div>
+        <div class="chef-bio">Fifteen seasons at top restaurants from Copenhagen to São Paulo inform Marcus's precise, ingredient-driven approach.</div>
+      </div>
+      <div class="chef-card reveal">
+        <img src="https://images.unsplash.com/photo-1635865165118-b1c4b5ffa5e8?w=400&q=80" alt="Sommelier Isabelle Fontaine" class="chef-img">
+        <div class="chef-name">Isabelle Fontaine</div>
+        <div class="chef-role">Head Sommelier</div>
+        <div class="gold-line" style="margin:12px auto;"></div>
+        <div class="chef-bio">A Master Sommelier with 15 years of cellar mastery, curating our 800-label wine program with impeccable taste.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               GALLERY                   -->
+<!-- ═══════════════════════════════════════ -->
+<section id="gallery" class="section-black" style="padding-bottom:0;">
+  <div class="container" style="margin-bottom:40px;">
+    <div class="gallery-header reveal">
+      <div>
+        <div class="section-tag">Visual Story</div>
+        <div class="gold-line" style="margin:16px 0;"></div>
+        <h2 class="section-title">The <span>Gallery</span></h2>
+      </div>
+      <a href="#" class="gallery-link">View All →</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="gallery-grid reveal">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant main hall"><div class="overlay"></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&q=80" alt="Plating"><div class="overlay"></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1549740425-5e9ed4d8cd34?w=600&q=80" alt="Wine"><div class="overlay"></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80" alt="Dessert"><div class="overlay"></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Chef at work"><div class="overlay"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--            TESTIMONIALS                 -->
+<!-- ═══════════════════════════════════════ -->
+<section id="testimonials" class="section-dark">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;" class="reveal">
+      <div class="section-tag">Guest Voices</div>
+      <div class="gold-line" style="margin:16px auto;"></div>
+      <h2 class="section-title">What Our Guests <span>Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"An evening at AURUM is less a dinner and more a pilgrimage. The wagyu course alone reduced our table to reverent silence. Chef Moreau has created something truly transcendent."</div>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah Whitmore" class="testimonial-avatar">
+          <div><div class="testimonial-name">Sarah Whitmore</div><div class="testimonial-via">Via Google · Verified Diner</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"The tasting menu is a masterclass in restraint and excess simultaneously. Every course revealed new dimensions. The chocolate universe dessert has become a recurring dream."</div>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James Holloway" class="testimonial-avatar">
+          <div><div class="testimonial-name">James Holloway</div><div class="testimonial-via">Via TripAdvisor · Verified Diner</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"The service is as impeccable as the food — intuitive without being intrusive. Isabelle's wine pairings were nothing short of revelatory. We left speaking in superlatives."</div>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Marie-Claire Dupont" class="testimonial-avatar">
+          <div><div class="testimonial-name">Marie-Claire Dupont</div><div class="testimonial-via">Via Resy · Verified Diner</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--             QR MENU SECTION             -->
+<!-- ═══════════════════════════════════════ -->
+<section class="section-black">
+  <div class="container">
+    <div class="qr-grid reveal">
+      <div>
+        <div class="section-tag">Digital Menu</div>
+        <div class="gold-line" style="margin:16px 0;"></div>
+        <h2 class="section-title">Scan Our <span>QR Menu</span></h2>
+        <div class="gold-line" style="margin:24px 0;"></div>
+        <p class="section-subtitle" style="margin-bottom:32px;">Access our full tasting menus, allergen information, and wine list instantly. Available in 6 languages for our international guests.</p>
+        <div class="qr-cta-group">
+          <a href="#" class="btn-reserve">Download Menu PDF</a>
+          <a href="#" class="btn-outline-gold">🍴 Order Online</a>
+        </div>
+      </div>
+      <div class="qr-box reveal-right">
+        <div class="qr-label">Scan to view full menu</div>
+        <div class="qr-code">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="100" fill="white"/>
+            <g fill="#0A0A0A">
+              <rect x="10" y="10" width="30" height="30"/><rect x="60" y="10" width="30" height="30"/><rect x="10" y="60" width="30" height="30"/>
+              <rect x="15" y="15" width="20" height="20" fill="white"/><rect x="65" y="15" width="20" height="20" fill="white"/><rect x="15" y="65" width="20" height="20" fill="white"/>
+              <rect x="20" y="20" width="10" height="10"/><rect x="70" y="20" width="10" height="10"/><rect x="20" y="70" width="10" height="10"/>
+              <rect x="60" y="60" width="10" height="10"/><rect x="75" y="60" width="15" height="5"/><rect x="60" y="75" width="5" height="15"/><rect x="70" y="70" width="10" height="10"/><rect x="80" y="80" width="10" height="10"/>
+              <rect x="45" y="10" width="5" height="5"/><rect x="55" y="15" width="5" height="5"/><rect x="45" y="25" width="5" height="5"/><rect x="50" y="35" width="5" height="5"/><rect x="45" y="45" width="5" height="5"/><rect x="55" y="50" width="5" height="5"/><rect x="45" y="55" width="5" height="5"/>
+            </g>
+          </svg>
+        </div>
+        <div class="qr-title">AURUM Digital Menu</div>
+        <div class="qr-url">menu.aurumnyc.com</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--             RESERVATION                 -->
+<!-- ═══════════════════════════════════════ -->
+<section id="reservation" class="section-dark">
+  <div class="container-sm">
+    <div style="text-align:center;margin-bottom:60px;" class="reveal">
+      <div class="section-tag">Experience Awaits</div>
+      <div class="gold-line" style="margin:16px auto;"></div>
+      <h2 class="section-title">Reserve Your <span>Table</span></h2>
+      <p class="section-subtitle" style="max-width:500px;margin:20px auto 0;">Secure your place at one of New York's most celebrated dining experiences. We recommend booking at least 3 weeks in advance.</p>
+    </div>
+    <div class="reserve-form" id="reservation-form-wrap">
+      <div id="reservation-success" style="display:none;text-align:center;padding:40px 0;">
+        <div style="font-size:40px;margin-bottom:16px;">✦</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--gold);margin-bottom:12px;">Reservation Confirmed</div>
+        <div class="section-subtitle">Thank you. You will receive a confirmation email shortly.<br>We look forward to welcoming you.</div>
+      </div>
+      <form id="res-form" onsubmit="submitReservation(event)">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input type="text" class="form-input" placeholder="Étienne" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input type="text" class="form-input" placeholder="Moreau" required>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-input" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone</label>
+            <input type="tel" class="form-input" placeholder="+1 (555) 000-0000">
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <label class="form-label">Date</label>
+            <input type="date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Time</label>
+            <select class="form-input form-select">
+              <option value="">Select Time</option>
+              <option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option>
+              <option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option>
+              <option>9:00 PM</option><option>9:30 PM</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Guests</label>
+            <select class="form-input form-select">
+              <option>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
+              <option>5 Guests</option><option>6 Guests</option><option>Private Dining</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Experience</label>
+          <select class="form-input form-select">
+            <option>À La Carte Dining</option>
+            <option>7-Course Tasting Menu</option>
+            <option>Chef's Table Experience</option>
+            <option>Private Dining Room</option>
+            <option>Wine Pairing Experience</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Special Requests</label>
+          <textarea class="form-input form-textarea" placeholder="Dietary requirements, allergies, celebrations..."></textarea>
+        </div>
+        <div class="form-submit-row">
+          <div class="form-disclaimer">By submitting, you agree to our reservation policy. A credit card is required for 4+ guests.</div>
+          <button type="submit" class="btn-reserve btn-large">Confirm Reservation ✦</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               CONTACT                   -->
+<!-- ═══════════════════════════════════════ -->
+<section id="contact" class="section-black">
+  <div class="container">
+    <div class="contact-grid reveal">
+      <div>
+        <div class="section-tag">Find Us</div>
+        <div class="gold-line" style="margin:16px 0;"></div>
+        <h2 class="section-title" style="font-size:2.5rem;">Get In <span>Touch</span></h2>
+        <div class="gold-line" style="margin:24px 0;"></div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">42 East 58th Street<br>Manhattan, New York, NY 10022</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Tuesday — Sunday<br>6:00 PM — 11:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Reservations</div>
+            <div class="contact-value">+1 (212) 800-AURUM</div>
+          </div>
+        </div>
+        <div class="contact-info-item" style="border:none;">
+          <div class="contact-icon">✉</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">reservations@aurumnyc.com</div>
+          </div>
+        </div>
+        <div class="social-section">
+          <div class="social-label">Follow Our Journey</div>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram">IG</a>
+            <a href="#" class="social-link" title="Facebook">FB</a>
+            <a href="#" class="social-link" title="Twitter">TW</a>
+            <a href="#" class="social-link" title="YouTube">YT</a>
+            <a href="#" class="social-link" title="TikTok">TK</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="map-container reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.183775455808!2d-73.97263968459388!3d40.76273407932745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258e8f8c0e79b%3A0x55a2cba03f1ab87!2s42+E+58th+St%2C+New+York%2C+NY+10022!5e0!3m2!1sen!2sus!4v1530220929656"
+            width="100%" height="300" style="border:none;filter:grayscale(80%) contrast(1.1) brightness(0.6);" loading="lazy" title="AURUM Location">
+          </iframe>
+        </div>
+        <div class="quick-enquiry">
+          <div class="section-tag" style="margin-bottom:12px;">Quick Enquiry</div>
+          <input type="text" class="form-input" placeholder="Your name" style="margin-bottom:10px;">
+          <input type="email" class="form-input" placeholder="your@email.com" style="margin-bottom:10px;">
+          <textarea class="form-input form-textarea" style="height:80px;margin-bottom:16px;" placeholder="Your message..."></textarea>
+          <button class="btn-reserve" style="width:100%;">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!--               FOOTER                    -->
+<!-- ═══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="nav-logo" style="display:inline-block;margin-bottom:20px;">AUR<span style="color:#f0e8d8;">UM</span></a>
+        <p class="footer-desc">A sanctuary of culinary excellence in the heart of Manhattan. Where every guest is treated as a cherished intimate.</p>
+        <div class="footer-tag">⋆ Michelin Three Star ⋆</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <div class="footer-links">
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#chefs" class="nav-link">Our Chefs</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#reservation" class="nav-link">Reserve</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Experiences</div>
+        <div class="footer-links">
+          <a href="#" class="nav-link">Tasting Menu</a>
+          <a href="#" class="nav-link">Chef's Table</a>
+          <a href="#" class="nav-link">Private Dining</a>
+          <a href="#" class="nav-link">Wine Cellar</a>
+          <a href="#" class="nav-link">Corporate Events</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Newsletter</div>
+        <p class="footer-newsletter-desc">Receive seasonal menus, wine releases, and exclusive member offers.</p>
+        <div class="newsletter-form">
+          <input type="email" class="form-input" placeholder="your@email.com" style="flex:1;">
+          <button class="newsletter-btn">→</button>
+        </div>
+        <div class="footer-address">42 East 58th Street<br>New York, NY 10022<br><span style="color:rgba(201,168,76,0.5);">+1 (212) 800-AURUM</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <div class="footer-copy">© 2025 AURUM FINE DINING. ALL RIGHTS RESERVED.</div>
+        <div class="footer-legal">
+          <a href="#" class="footer-legal-link">PRIVACY</a>
+          <a href="#" class="footer-legal-link">TERMS</a>
+          <a href="#" class="footer-legal-link">SITEMAP</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════ -->
+<!--           ADMIN DASHBOARD               -->
+<!-- ═══════════════════════════════════════ -->
+<div id="admin-panel">
+  <div class="admin-sidebar">
+    <div class="admin-logo-wrap">
+      <div class="admin-logo">AURUM Admin</div>
+      <div class="admin-version">Dashboard v2.0</div>
+    </div>
+    <div class="admin-nav">
+      <div onclick="showAdminTab('overview')" class="admin-nav-item active" id="tab-overview">Overview</div>
+      <div onclick="showAdminTab('reservations')" class="admin-nav-item" id="tab-reservations">Reservations</div>
+      <div onclick="showAdminTab('menu-mgr')" class="admin-nav-item" id="tab-menu-mgr">Menu Manager</div>
+      <div onclick="showAdminTab('orders')" class="admin-nav-item" id="tab-orders">Orders</div>
+    </div>
+    <div class="admin-close-wrap">
+      <button onclick="toggleAdmin(null)" class="admin-close-btn">✕ Close Admin</button>
+    </div>
+  </div>
+  <div class="admin-content">
+    <div id="admin-overview">
+      <div class="admin-header">
+        <div>
+          <div class="admin-greeting">Good evening, Chef ✦</div>
+          <div class="admin-subtext">Dashboard Overview · Tonight's Service</div>
+        </div>
+        <div class="admin-badges">
+          <div class="badge badge-green">Kitchen: OPEN</div>
+          <div class="badge badge-gold">Reservations: 18/24</div>
+        </div>
+      </div>
+      <div class="admin-stats-grid">
+        <div class="admin-stat"><div class="admin-stat-label">Tonight's Revenue</div><div class="admin-stat-value">$12,480</div><div class="admin-stat-change positive">↑ 18% vs last week</div></div>
+        <div class="admin-stat"><div class="admin-stat-label">Reservations</div><div class="admin-stat-value">18<span class="admin-stat-of">/24</span></div><div class="admin-stat-change warning">6 tables remaining</div></div>
+        <div class="admin-stat"><div class="admin-stat-label">Avg. Check</div><div class="admin-stat-value">$340</div><div class="admin-stat-change positive">↑ $22 vs avg</div></div>
+        <div class="admin-stat"><div class="admin-stat-label">Staff On Duty</div><div class="admin-stat-value">24</div><div class="admin-stat-change neutral">Full service team</div></div>
+      </div>
+      <div class="admin-table-wrap">
+        <div class="admin-table-title">Tonight's Reservations</div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Guest</th><th>Time</th><th>Guests</th><th>Experience</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="res-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div id="admin-reservations" style="display:none;">
+      <div class="admin-greeting">All Reservations</div>
+      <div class="admin-placeholder">Reservation management connected to Firebase. Full CRUD interface available in production deployment.</div>
+    </div>
+    <div id="admin-menu-mgr" style="display:none;">
+      <div class="admin-greeting">Dynamic Menu Manager</div>
+      <div class="admin-menu-grid">
+        <div class="admin-form-card">
+          <div class="admin-table-title">Add New Dish</div>
+          <input type="text" class="form-input" placeholder="Dish name" style="margin-bottom:10px;">
+          <input type="number" class="form-input" placeholder="Price ($)" style="margin-bottom:10px;">
+          <select class="form-input form-select" style="margin-bottom:10px;"><option>Starters</option><option>Mains</option><option>Desserts</option></select>
+          <textarea class="form-input form-textarea" style="height:80px;margin-bottom:16px;" placeholder="Description..."></textarea>
+          <button class="btn-reserve" style="width:100%;">Add to Menu</button>
+        </div>
+        <div class="admin-form-card">
+          <div class="admin-table-title">Current Items (Firebase)</div>
+          <div class="admin-placeholder">• A5 Wagyu Tenderloin — $185<br>• Atlantic Lobster Bisque — $95<br>• Duck Confit Royale — $120<br>• Chocolate Universe — $45<br>• Sea Urchin Custard — $85<br>• Truffle Risotto — $75</div>
+        </div>
+      </div>
+    </div>
+    <div id="admin-orders" style="display:none;">
+      <div class="admin-greeting">Online Orders</div>
+      <div class="admin-placeholder">Connected to payment gateway. Orders stream in real-time via Firebase Realtime Database.</div>
+    </div>
+  </div>
+</div>
+
+<!-- JavaScript -->
+<script src="js/menu-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
